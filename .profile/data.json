@@ -1,7 +1,7 @@
 {
- "key": "b7077d58",
+ "key": "d0c24346",
  "stars": 4,
- "contributions": 268,
+ "contributions": 269,
  "repos": 37,
  "followers": 1,
  "languages": [
@@ -123,28 +123,23 @@
    {
     "c": 1,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 4
  },
  "pins": [
-  {
-   "name": "EnClient_Mrim",
-   "url": "https://github.com/Begitdj/EnClient_Mrim",
-   "text": "EnClinet - это клиент для протокола  сервиса Mail.Ru Agent!",
-   "fork": false,
-   "stars": 0,
-   "language": "Python",
-   "topics": []
-  },
   {
    "name": "android_kernel_xiaomi_mt6785",
    "url": "https://github.com/Begitdj/android_kernel_xiaomi_mt6785",
@@ -196,6 +191,15 @@
    "fork": false,
    "stars": 0,
    "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "faosp-e610-port",
+   "url": "https://github.com/Begitdj/faosp-e610-port",
+   "text": "faosp",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
    "topics": []
   }
  ],
